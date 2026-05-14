@@ -1,0 +1,77 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const products = [
+  {
+    name: "Ocean Quiet Book",
+    emoji: "🐠",
+    desc: "Underwater adventures with matching, counting, and zippers.",
+    benefits: ["Fine motor development", "Concentration", "Sensory exploration"],
+    age: "2–5 years",
+  },
+  {
+    name: "Animal Activity Book",
+    emoji: "🦁",
+    desc: "Match animals, sort by colour, and discover the natural world.",
+    benefits: ["Matching skills", "Creativity", "Independent play"],
+    age: "1.5–4 years",
+  },
+  {
+    name: "Travel Quiet Book",
+    emoji: "✈️",
+    desc: "Perfect for restaurants, planes, and car rides. Keeps little ones engaged.",
+    benefits: ["Screen-free travel", "Quiet time", "Storytelling"],
+    age: "2–5 years",
+  },
+  {
+    name: "Farm Life Quiet Book",
+    emoji: "🐄",
+    desc: "Farmers, animals, and activities that teach about everyday life.",
+    benefits: ["Language development", "Fine motor", "Role play"],
+    age: "1.5–4 years",
+  },
+];
+---
+
+<Base title="Quiet Books" description="Interactive quiet books for sensory learning, fine motor development, and screen-free play for toddlers aged 1–5.">
+
+  <section class="bg-gradient-to-br from-[#faf6f1] to-[#f0e8db] py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <a href="/shop" class="text-[#c8714a] text-sm font-medium hover:underline">← Back to Shop</a>
+      <div class="mt-6 max-w-2xl">
+        <h1 class="font-serif text-4xl md:text-5xl text-[#5c3d2e] mb-4">Quiet Books</h1>
+        <p class="text-[#7a6055] text-lg">
+          Interactive soft books designed to support sensory learning, concentration, and fine motor development through hands-on play. Screen-free and endlessly reusable.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 max-w-6xl mx-auto px-6">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+      {products.map((p) => (
+        <div class="card">
+          <div class="text-4xl mb-3">{p.emoji}</div>
+          <h3 class="font-serif text-lg text-[#5c3d2e] mb-1">{p.name}</h3>
+          <p class="text-[#7a6055] text-sm mb-3">{p.desc}</p>
+          <p class="text-xs text-[#c8714a] font-semibold mb-2">Age: {p.age}</p>
+          <ul class="space-y-1">
+            {p.benefits.map((b) => (
+              <li class="text-xs text-[#7a6055] flex gap-1.5 items-center">
+                <span class="w-1 h-1 rounded-full bg-[#8aab8a]"></span>{b}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+
+    <!-- Shopify Buy Button embed for Quiet Books collection -->
+    <div class="bg-[#f0e8db] rounded-3xl p-10 text-center">
+      <p class="text-[#7a6055] font-medium mb-2">🛒 Shopify Buy Buttons — Quiet Books Collection</p>
+      <p class="text-sm text-[#7a6055]">Paste your Shopify Buy Button embed code below.</p>
+      <div id="shopify-collection-quiet-books" class="mt-6"></div>
+    </div>
+  </section>
+
+</Base>

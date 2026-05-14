@@ -1,0 +1,108 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const categories = [
+  {
+    title: "Quiet Books",
+    emoji: "📖",
+    desc: "Interactive reusable sensory books for fine motor and concentration.",
+    href: "/shop/quiet-books",
+    color: "bg-[#8aab8a]/20",
+  },
+  {
+    title: "Worksheets & Activity Books",
+    emoji: "✏️",
+    desc: "Printable educational fun — instant PDF downloads and physical sets.",
+    href: "/shop/worksheets",
+    color: "bg-[#e8c4b8]/40",
+  },
+  {
+    title: "Montessori Toys",
+    emoji: "🪵",
+    desc: "Open-ended wooden toys for independent, purposeful play.",
+    href: "/shop/montessori",
+    color: "bg-[#d4a847]/20",
+  },
+  {
+    title: "Creative Kits",
+    emoji: "🎨",
+    desc: "Ready-to-use activity boxes for art, sensory play, and creativity.",
+    href: "/shop/creative-kits",
+    color: "bg-[#c8714a]/15",
+  },
+];
+---
+
+<Base title="Shop" description="Educational play products, quiet books, activity kits, worksheets, and sensory learning tools for creative little minds.">
+
+  <!-- HERO -->
+  <section class="bg-gradient-to-br from-[#faf6f1] to-[#f0e8db] py-16">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h1 class="font-serif text-4xl md:text-5xl text-[#5c3d2e] mb-4">Creative Learning Shop</h1>
+      <p class="text-[#7a6055] text-lg max-w-2xl mx-auto">
+        Educational play products, quiet books, activity kits, and sensory tools for creative little minds aged 1–6.
+      </p>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="py-16 max-w-6xl mx-auto px-6">
+    <h2 class="section-heading text-center mb-10">Shop by Category</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {categories.map((cat) => (
+        <a href={cat.href} class={`card group block ${cat.color}`}>
+          <div class="text-4xl mb-4">{cat.emoji}</div>
+          <h3 class="font-serif text-xl text-[#5c3d2e] mb-2 group-hover:text-[#c8714a] transition-colors">{cat.title}</h3>
+          <p class="text-[#7a6055] text-sm">{cat.desc}</p>
+          <span class="inline-block mt-4 text-[#c8714a] font-semibold text-sm">Shop Now →</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- SHOPIFY SECTION: Featured products -->
+  <!--
+    SHOPIFY INTEGRATION INSTRUCTIONS:
+    1. In your Shopify admin → Sales Channels → Buy Button
+    2. Create a "Collection" buy button for each category
+    3. Copy the generated <script> embed code
+    4. Paste it below in the appropriate div
+
+    Each div with id="shopify-collection-*" is where you paste the embed.
+    The Shopify Buy Button SDK is already loaded in Base.astro.
+  -->
+  <section class="pb-20 max-w-6xl mx-auto px-6">
+    <h2 class="section-heading text-center mb-10">Featured Products</h2>
+
+    <div class="bg-[#f0e8db] rounded-3xl p-10 text-center">
+      <p class="text-[#7a6055] mb-4 font-medium">
+        🛒 Shopify product embed goes here
+      </p>
+      <p class="text-sm text-[#7a6055] max-w-lg mx-auto">
+        After connecting your Shopify store, paste your Buy Button embed code in this section.
+        See the <a href="#shopify-setup" class="text-[#c8714a] font-semibold underline">setup guide below</a> for step-by-step instructions.
+      </p>
+      <!-- Shopify Buy Button embed — paste your code here: -->
+      <div id="shopify-collection-featured" class="mt-6"></div>
+    </div>
+  </section>
+
+  <!-- SHOPIFY SETUP GUIDE (visible to you, can delete later) -->
+  <section id="shopify-setup" class="max-w-4xl mx-auto px-6 pb-20">
+    <div class="bg-white rounded-3xl p-8 border border-[#f0e8db]">
+      <h3 class="font-serif text-2xl text-[#5c3d2e] mb-4">How to Connect Shopify</h3>
+      <ol class="space-y-3 text-[#7a6055] text-sm list-decimal list-inside">
+        <li>Sign up for <strong class="text-[#5c3d2e]">Shopify Starter ($5/mo)</strong> at shopify.com</li>
+        <li>Add your products (photos, price, description, variants)</li>
+        <li>Go to <strong class="text-[#5c3d2e]">Sales Channels → Buy Button</strong> in your Shopify admin</li>
+        <li>Create a Buy Button for a product or collection</li>
+        <li>Copy the embed code and paste it into the relevant page in this site</li>
+        <li>The Shopify SDK is already included — it will render the button automatically</li>
+      </ol>
+      <p class="mt-4 text-xs text-[#7a6055]">
+        Delete this setup guide once your store is connected.
+      </p>
+    </div>
+  </section>
+
+</Base>

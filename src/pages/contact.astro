@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+
+const subjectOptions = [
+  "Book a Birthday Party",
+  "Workshop Enquiry",
+  "Kita Program",
+  "Free Worksheets",
+  "Product Question",
+  "Press / Collaboration",
+  "Other",
+];
+---
+
+<Base title="Contact" description="Get in touch with Bloom & Play Berlin — book a party, enquire about workshops, or ask about our products.">
+
+  <section class="bg-gradient-to-br from-[#faf6f1] to-[#f0e8db] py-16">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h1 class="font-serif text-4xl md:text-5xl text-[#5c3d2e] mb-4">Get in Touch</h1>
+      <p class="text-[#7a6055] text-lg max-w-xl mx-auto">
+        We'd love to hear from you. Whether it's a party, workshop, or product question — drop us a message and we'll reply within 24 hours.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-12">
+
+    <!-- Contact Info -->
+    <div class="space-y-6">
+      <div>
+        <h3 class="font-serif text-xl text-[#5c3d2e] mb-3">Contact Details</h3>
+        <div class="space-y-3 text-[#7a6055] text-sm">
+          <p class="flex items-center gap-2">
+            <span class="text-lg">📍</span> Berlin, Germany
+          </p>
+          <p class="flex items-center gap-2">
+            <span class="text-lg">📧</span>
+            <a href="mailto:hello@bloomandplay.de" class="hover:text-[#c8714a] transition-colors">hello@bloomandplay.de</a>
+          </p>
+          <p class="flex items-center gap-2">
+            <span class="text-lg">⏰</span> Mon–Fri, 9am–6pm CET
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-serif text-xl text-[#5c3d2e] mb-3">Follow Us</h3>
+        <div class="flex gap-4">
+          <a href="https://instagram.com/bloomandplay" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-[#c8714a] flex items-center justify-center text-white hover:bg-[#b05e39] transition-colors" aria-label="Instagram">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://pinterest.com/bloomandplay" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-[#c8714a] flex items-center justify-center text-white hover:bg-[#b05e39] transition-colors" aria-label="Pinterest">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-[#8aab8a]/15 rounded-2xl p-5">
+        <p class="text-sm font-semibold text-[#5c3d2e] mb-1">🎂 Party Bookings</p>
+        <p class="text-xs text-[#7a6055]">We recommend booking at least 4–6 weeks in advance, especially for weekend slots.</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="md:col-span-2">
+      <!-- Replace YOUR_FORM_ID with your Formspark form ID -->
+      <form
+        action="https://submit-form.com/YOUR_FORM_ID"
+        class="bg-white rounded-3xl p-8 shadow-lg space-y-5"
+      >
+        <input type="hidden" name="_redirect" value="https://bloomandplay.de/thank-you" />
+
+        <div class="grid md:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm font-semibold text-[#5c3d2e] mb-1.5">Name *</label>
+            <input type="text" name="name" required class="w-full border border-[#f0e8db] rounded-xl px-4 py-3 focus:outline-none focus:border-[#c8714a] text-[#3d2b1f] bg-[#faf6f1]" placeholder="Your name" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-[#5c3d2e] mb-1.5">Email *</label>
+            <input type="email" name="email" required class="w-full border border-[#f0e8db] rounded-xl px-4 py-3 focus:outline-none focus:border-[#c8714a] text-[#3d2b1f] bg-[#faf6f1]" placeholder="you@example.com" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-[#5c3d2e] mb-1.5">Subject</label>
+          <select name="subject" class="w-full border border-[#f0e8db] rounded-xl px-4 py-3 focus:outline-none focus:border-[#c8714a] text-[#3d2b1f] bg-[#faf6f1]">
+            {subjectOptions.map((s) => <option>{s}</option>)}
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-[#5c3d2e] mb-1.5">Message *</label>
+          <textarea name="message" rows="5" required class="w-full border border-[#f0e8db] rounded-xl px-4 py-3 focus:outline-none focus:border-[#c8714a] text-[#3d2b1f] bg-[#faf6f1] resize-none" placeholder="Tell us how we can help..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary w-full text-center py-4 text-base">
+          Send Message
+        </button>
+        <p class="text-xs text-[#7a6055] text-center">We reply within 24 hours on weekdays.</p>
+      </form>
+    </div>
+  </section>
+
+</Base>

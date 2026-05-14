@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const products = [
+  { name: "Rainbow Stacker", emoji: "🌈", desc: "Classic open-ended stacking toy that grows with your child.", age: "12m+" },
+  { name: "Sorting Tray Set", emoji: "🔶", desc: "Colour and shape sorting for early problem-solving.", age: "18m+" },
+  { name: "Threading Beads", emoji: "🔴", desc: "Fine motor threading activity with colourful wooden beads.", age: "2+" },
+  { name: "Busy Board", emoji: "🔑", desc: "Latches, zippers, and buckles for real-world skill building.", age: "18m+" },
+  { name: "Shape Puzzle Set", emoji: "🧩", desc: "Simple wooden inset puzzles for shape recognition.", age: "12m+" },
+  { name: "Wooden Blocks", emoji: "🪵", desc: "Natural open-ended building blocks for creative construction.", age: "12m+" },
+];
+---
+
+<Base title="Montessori Toys" description="Beautiful Montessori-inspired wooden toys for open-ended play, fine motor development, and independent learning.">
+
+  <section class="bg-gradient-to-br from-[#faf6f1] to-[#f0e8db] py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <a href="/shop" class="text-[#c8714a] text-sm font-medium hover:underline">← Back to Shop</a>
+      <div class="mt-6 max-w-2xl">
+        <h1 class="font-serif text-4xl md:text-5xl text-[#5c3d2e] mb-4">Montessori Toys</h1>
+        <p class="text-[#7a6055] text-lg">Beautiful, open-ended wooden toys that support independent play, creativity, fine motor development, and problem-solving.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 max-w-6xl mx-auto px-6">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+      {products.map((p) => (
+        <div class="card">
+          <div class="text-4xl mb-3">{p.emoji}</div>
+          <span class="inline-block text-xs bg-[#d4a847]/20 text-[#5c3d2e] font-semibold px-2.5 py-0.5 rounded-full mb-2">Age {p.age}</span>
+          <h3 class="font-serif text-lg text-[#5c3d2e] mb-1">{p.name}</h3>
+          <p class="text-[#7a6055] text-sm">{p.desc}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="bg-[#f0e8db] rounded-3xl p-10 text-center">
+      <p class="text-[#7a6055] font-medium mb-2">🛒 Shopify Buy Buttons — Montessori Collection</p>
+      <p class="text-sm text-[#7a6055]">Paste your Shopify Buy Button embed code below.</p>
+      <div id="shopify-collection-montessori" class="mt-6"></div>
+    </div>
+  </section>
+
+</Base>

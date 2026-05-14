@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const packs = [
+  { name: "Flower Creativity Pack", emoji: "🌸", items: ["Coloring pages", "Matching games", "Tracing sheets", "Cut & paste"], format: "PDF Download" },
+  { name: "Ocean Theme Pack", emoji: "🌊", items: ["Underwater coloring", "Fish counting", "Sea creature matching", "Scissor skills"], format: "PDF Download" },
+  { name: "Fine Motor Activity Sheets", emoji: "✂️", items: ["Tracing lines", "Dot-to-dot", "Threading patterns", "Scissor paths"], format: "PDF Download" },
+  { name: "Toddler Activity Pack", emoji: "🐣", items: ["Simple matching", "Big coloring", "Sticker pages", "Shape sorting"], format: "PDF Download" },
+  { name: "Seasonal Learning Pack", emoji: "🍂", items: ["Spring, summer, autumn, winter themes", "Seasonal coloring", "Sorting activities"], format: "PDF Bundle" },
+  { name: "Birthday Printable Pack", emoji: "🎂", items: ["Party games", "Treasure hunt", "Bingo cards", "Name banners"], format: "PDF Download" },
+];
+---
+
+<Base title="Worksheets & Activity Books" description="Printable worksheets and activity books for toddlers and preschoolers. Instant PDF downloads for fine motor, creativity, and early learning.">
+
+  <section class="bg-gradient-to-br from-[#faf6f1] to-[#f0e8db] py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <a href="/shop" class="text-[#c8714a] text-sm font-medium hover:underline">← Back to Shop</a>
+      <div class="mt-6 max-w-2xl">
+        <h1 class="font-serif text-4xl md:text-5xl text-[#5c3d2e] mb-4">Worksheets & Activity Books</h1>
+        <p class="text-[#7a6055] text-lg">Instant PDF downloads and printable bundles for creative, educational screen-free play at home.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 max-w-6xl mx-auto px-6">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+      {packs.map((p) => (
+        <div class="card">
+          <div class="text-4xl mb-3">{p.emoji}</div>
+          <span class="inline-block text-xs bg-[#8aab8a]/20 text-[#5c3d2e] font-semibold px-2.5 py-0.5 rounded-full mb-2">{p.format}</span>
+          <h3 class="font-serif text-lg text-[#5c3d2e] mb-2">{p.name}</h3>
+          <ul class="space-y-1">
+            {p.items.map((item) => (
+              <li class="text-sm text-[#7a6055] flex gap-1.5 items-center">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#c8714a] flex-shrink-0"></span>{item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+
+    <div class="bg-[#f0e8db] rounded-3xl p-10 text-center">
+      <p class="text-[#7a6055] font-medium mb-2">🛒 Shopify Buy Buttons — Worksheets Collection</p>
+      <p class="text-sm text-[#7a6055]">Paste your Shopify Buy Button embed code below.</p>
+      <div id="shopify-collection-worksheets" class="mt-6"></div>
+    </div>
+  </section>
+
+</Base>

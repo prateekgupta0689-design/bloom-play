@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf6f1;
+  --color-beige: #f0e8db;
+  --color-sage: #8aab8a;
+  --color-sage-dark: #6b8f6b;
+  --color-terracotta: #c8714a;
+  --color-terracotta-dark: #b05e39;
+  --color-dusty-pink: #e8c4b8;
+  --color-mustard: #d4a847;
+  --color-warm-brown: #5c3d2e;
+  --color-text: #3d2b1f;
+  --color-text-light: #7a6055;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-cream);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: var(--color-terracotta);
+  color: white;
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color 0.2s, transform 0.1s;
+  text-decoration: none;
+}
+.btn-primary:hover {
+  background-color: var(--color-terracotta-dark);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--color-terracotta);
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 2px solid var(--color-terracotta);
+  transition: all 0.2s;
+  text-decoration: none;
+}
+.btn-secondary:hover {
+  background-color: var(--color-terracotta);
+  color: white;
+  transform: translateY(-1px);
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  color: var(--color-warm-brown);
+  line-height: 1.2;
+}
+
+.card {
+  background: white;
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  box-shadow: 0 2px 16px rgba(92, 61, 46, 0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(92, 61, 46, 0.12);
+}

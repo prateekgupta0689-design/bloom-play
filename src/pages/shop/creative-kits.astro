@@ -1,0 +1,75 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const kits = [
+  {
+    name: "Finger Painting Kit",
+    emoji: "🖐️",
+    desc: "Everything for a mess-free finger painting session at home.",
+    includes: ["Non-toxic paints", "Canvas cards", "Apron", "Activity guide"],
+    age: "1–4 years",
+  },
+  {
+    name: "Flower Creativity Kit",
+    emoji: "🌸",
+    desc: "Press, paint, and create beautiful flower art.",
+    includes: ["Watercolor paints", "Stamps", "Paper sheets", "Instruction cards"],
+    age: "2–5 years",
+  },
+  {
+    name: "Sensory Play Box",
+    emoji: "🌈",
+    desc: "A full sensory bin set up in a box — open and play.",
+    includes: ["Sensory materials", "Tools & scoops", "Activity mat", "Guide"],
+    age: "1–4 years",
+  },
+  {
+    name: "Rainy Day Creativity Pack",
+    emoji: "🌧️",
+    desc: "12+ activities to fill a long indoor day with creative fun.",
+    includes: ["Art supplies", "Printable sheets", "Sticker activities", "Story prompts"],
+    age: "2–6 years",
+  },
+];
+---
+
+<Base title="Creative Kits" description="Ready-to-use creativity kits for kids — finger painting, sensory play, flower art, and rainy day activity boxes.">
+
+  <section class="bg-gradient-to-br from-[#faf6f1] to-[#f0e8db] py-16">
+    <div class="max-w-6xl mx-auto px-6">
+      <a href="/shop" class="text-[#c8714a] text-sm font-medium hover:underline">← Back to Shop</a>
+      <div class="mt-6 max-w-2xl">
+        <h1 class="font-serif text-4xl md:text-5xl text-[#5c3d2e] mb-4">Creative Kits</h1>
+        <p class="text-[#7a6055] text-lg">Ready-to-use activity boxes that make screen-free creative time easy for parents and magical for children.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 max-w-6xl mx-auto px-6">
+    <div class="grid sm:grid-cols-2 gap-6 mb-12">
+      {kits.map((k) => (
+        <div class="card">
+          <div class="text-4xl mb-3">{k.emoji}</div>
+          <span class="inline-block text-xs bg-[#c8714a]/15 text-[#5c3d2e] font-semibold px-2.5 py-0.5 rounded-full mb-2">Ages {k.age}</span>
+          <h3 class="font-serif text-xl text-[#5c3d2e] mb-2">{k.name}</h3>
+          <p class="text-[#7a6055] text-sm mb-4">{k.desc}</p>
+          <h4 class="text-xs font-semibold text-[#5c3d2e] uppercase tracking-wide mb-2">Includes:</h4>
+          <ul class="space-y-1">
+            {k.includes.map((item) => (
+              <li class="text-sm text-[#7a6055] flex gap-1.5 items-center">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#c8714a] flex-shrink-0"></span>{item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+
+    <div class="bg-[#f0e8db] rounded-3xl p-10 text-center">
+      <p class="text-[#7a6055] font-medium mb-2">🛒 Shopify Buy Buttons — Creative Kits Collection</p>
+      <p class="text-sm text-[#7a6055]">Paste your Shopify Buy Button embed code below.</p>
+      <div id="shopify-collection-creative-kits" class="mt-6"></div>
+    </div>
+  </section>
+
+</Base>

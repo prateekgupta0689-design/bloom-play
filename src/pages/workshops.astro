@@ -1,0 +1,111 @@
+---
+import Base from '../layouts/Base.astro';
+
+const workshops = [
+  {
+    title: "Kita Creative Days",
+    emoji: "🏫",
+    desc: "We bring creative, educational activities directly to daycare centers. Sessions are designed for groups of 8–20 children.",
+    activities: ["Finger painting", "Sensory play", "Fine motor stations", "Color sorting"],
+    duration: "1.5–2 hours",
+    anchor: "kita",
+  },
+  {
+    title: "Parent & Child Workshops",
+    emoji: "👨‍👩‍👦",
+    desc: "Hands-on creative learning experiences for parents and toddlers together — build connection through play.",
+    activities: ["Process art", "Sensory bins", "Nature crafts", "Creative storytelling"],
+    duration: "1.5 hours",
+    anchor: "parent-child",
+  },
+  {
+    title: "Holiday Workshops",
+    emoji: "🌸",
+    desc: "Seasonal creativity and sensory learning events — from Easter crafts to Christmas activities.",
+    activities: ["Seasonal coloring", "Themed sensory play", "Holiday crafts", "Nature art"],
+    duration: "2 hours",
+    anchor: "holiday",
+  },
+  {
+    title: "Weekend Creative Clubs",
+    emoji: "🎨",
+    desc: "Small-group weekly sessions (max 8 children) for regular creative development and learning through art.",
+    activities: ["Painting workshops", "Montessori activities", "Fine motor play", "Group projects"],
+    duration: "1 hour",
+    anchor: "weekend",
+  },
+];
+
+const ageGroups = [
+  { label: "1–3 years", desc: "Sensory-first, exploratory, parent-accompanied" },
+  { label: "3–5 years", desc: "Guided creative projects with independence" },
+  { label: "5–7 years", desc: "Structured workshops with creative challenges" },
+];
+---
+
+<Base title="Workshops" description="Creative learning workshops for children in Berlin — Kita programs, parent-child sessions, holiday workshops, and weekend clubs.">
+
+  <!-- HERO -->
+  <section class="bg-gradient-to-br from-[#faf6f1] to-[#f0e8db] py-20">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h1 class="font-serif text-4xl md:text-5xl text-[#5c3d2e] mb-6">Creative Learning Workshops</h1>
+      <p class="text-[#7a6055] text-lg max-w-2xl mx-auto mb-8">
+        Hands-on creative experiences for children and families in Berlin. Small groups, qualified guidance, and materials included.
+      </p>
+      <a href="/contact?subject=workshop-enquiry" class="btn-primary">Enquire About Workshops</a>
+    </div>
+  </section>
+
+  <!-- WORKSHOP TYPES -->
+  <section class="py-20 max-w-6xl mx-auto px-6">
+    <h2 class="section-heading text-center mb-12">Workshop Programs</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      {workshops.map((w) => (
+        <div id={w.anchor} class="card">
+          <div class="text-4xl mb-4">{w.emoji}</div>
+          <div class="flex items-start justify-between mb-3">
+            <h3 class="font-serif text-2xl text-[#5c3d2e]">{w.title}</h3>
+            <span class="text-xs bg-[#8aab8a]/20 text-[#5c3d2e] font-semibold px-3 py-1 rounded-full whitespace-nowrap ml-4">{w.duration}</span>
+          </div>
+          <p class="text-[#7a6055] mb-4">{w.desc}</p>
+          <h4 class="text-xs font-semibold text-[#5c3d2e] uppercase tracking-wide mb-2">Activities include:</h4>
+          <ul class="grid grid-cols-2 gap-1.5">
+            {w.activities.map((a) => (
+              <li class="text-sm text-[#7a6055] flex gap-1.5 items-center">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#c8714a] flex-shrink-0"></span>{a}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- AGE GROUPS -->
+  <section class="bg-[#f0e8db] py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="section-heading text-center mb-10">Age-Appropriate Sessions</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        {ageGroups.map((g) => (
+          <div class="card text-center">
+            <div class="text-4xl mb-3">👶</div>
+            <h3 class="font-serif text-xl text-[#5c3d2e] mb-2">{g.label}</h3>
+            <p class="text-[#7a6055] text-sm">{g.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ENQUIRY CTA -->
+  <section class="py-20 max-w-6xl mx-auto px-6 text-center">
+    <div class="bg-[#8aab8a]/15 rounded-3xl p-12">
+      <h2 class="section-heading mb-4">Book a Workshop</h2>
+      <p class="text-[#7a6055] max-w-lg mx-auto mb-8">
+        Whether you're a parent, Kita coordinator, or event organiser — we'd love to bring creative learning to your space.
+      </p>
+      <a href="/contact?subject=workshop-enquiry" class="btn-primary">Get in Touch</a>
+    </div>
+  </section>
+
+</Base>
